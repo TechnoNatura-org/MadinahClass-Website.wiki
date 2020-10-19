@@ -1,1 +1,1 @@
-©2020 by Madinah Class, coded and designed by @Aldhanekaa, and Arsa
+©2020 by Madinah Class | Developed and designed by @Aldhanekaa, and Arsa
