@@ -1,1 +1,1 @@
-©2020 by **Madinah Class**
+©2020 by **Madinah Class**, All rights reserved
