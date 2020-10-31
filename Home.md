@@ -32,5 +32,3 @@ including:
 - PHP
 - HTML
 - JavaScript
-
-Last modified : 19 October 2020 by @Aldhanekaa
